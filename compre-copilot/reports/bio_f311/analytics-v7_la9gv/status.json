@@ -1,0 +1,10 @@
+{
+  "questions": 124,
+  "total_marks": 370.0,
+  "pending": 124,
+  "completed": 0,
+  "assigned_marks": null,
+  "review_rows": 124,
+  "classifier_model": "gpt-4.1-mini",
+  "review_semantics": "Pending classifications have empty candidates. Topic aggregates are withheld while any classification is pending."
+}

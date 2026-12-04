@@ -1,0 +1,19 @@
+course_id: stanford_cs
+data_dir: data/stanford_cs
+sources:
+  slide: slides
+  handout: handout
+  textbook: textbook
+  pyq: pyq
+models:
+  embedding: text-embedding-3-small
+  chat: gpt-4.1-mini
+retrieval:
+  prior_lambda: 0.15
+  recency_half_life_years: 3
+links:
+  similarity_threshold: 0.80
+printing:
+  slides_per_printed_page: 1
+  slide_offset: 0
+  sheet_offset: 0
